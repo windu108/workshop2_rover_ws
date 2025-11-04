@@ -1,0 +1,42 @@
+[0.067s] Invoking command in '/home/ros/urc_rover_ws/build/rover_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ros/urc_rover_ws/src/rover_description -DCMAKE_INSTALL_PREFIX=/home/ros/urc_rover_ws/install/rover_description
+[0.718s] -- The C compiler identification is GNU 11.4.0
+[1.187s] -- The CXX compiler identification is GNU 11.4.0
+[1.228s] -- Detecting C compiler ABI info
+[1.972s] -- Detecting C compiler ABI info - done
+[1.998s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.998s] -- Detecting C compile features
+[1.999s] -- Detecting C compile features - done
+[2.006s] -- Detecting CXX compiler ABI info
+[2.696s] -- Detecting CXX compiler ABI info - done
+[2.723s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[2.724s] -- Detecting CXX compile features
+[2.724s] -- Detecting CXX compile features - done
+[2.739s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[3.572s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[3.837s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[4.081s] -- Added test 'lint_cmake' to check CMake code style
+[4.090s] -- Added test 'xmllint' to check XML markup files
+[4.101s] -- Configuring done
+[4.128s] -- Generating done
+[4.152s] -- Build files have been written to: /home/ros/urc_rover_ws/build/rover_description
+[4.160s] Invoked command in '/home/ros/urc_rover_ws/build/rover_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ros/urc_rover_ws/src/rover_description -DCMAKE_INSTALL_PREFIX=/home/ros/urc_rover_ws/install/rover_description
+[4.165s] Invoking command in '/home/ros/urc_rover_ws/build/rover_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ros/urc_rover_ws/build/rover_description -- -j8 -l8
+[4.480s] Invoked command in '/home/ros/urc_rover_ws/build/rover_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ros/urc_rover_ws/build/rover_description -- -j8 -l8
+[4.545s] Invoking command in '/home/ros/urc_rover_ws/build/rover_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ros/urc_rover_ws/build/rover_description
+[4.613s] -- Install configuration: ""
+[4.615s] -- Installing: /home/ros/urc_rover_ws/install/rover_description/share/ament_index/resource_index/package_run_dependencies/rover_description
+[4.620s] -- Installing: /home/ros/urc_rover_ws/install/rover_description/share/ament_index/resource_index/parent_prefix_path/rover_description
+[4.622s] -- Installing: /home/ros/urc_rover_ws/install/rover_description/share/rover_description/environment/ament_prefix_path.sh
+[4.624s] -- Installing: /home/ros/urc_rover_ws/install/rover_description/share/rover_description/environment/ament_prefix_path.dsv
+[4.626s] -- Installing: /home/ros/urc_rover_ws/install/rover_description/share/rover_description/environment/path.sh
+[4.627s] -- Installing: /home/ros/urc_rover_ws/install/rover_description/share/rover_description/environment/path.dsv
+[4.629s] -- Installing: /home/ros/urc_rover_ws/install/rover_description/share/rover_description/local_setup.bash
+[4.631s] -- Installing: /home/ros/urc_rover_ws/install/rover_description/share/rover_description/local_setup.sh
+[4.633s] -- Installing: /home/ros/urc_rover_ws/install/rover_description/share/rover_description/local_setup.zsh
+[4.635s] -- Installing: /home/ros/urc_rover_ws/install/rover_description/share/rover_description/local_setup.dsv
+[4.637s] -- Installing: /home/ros/urc_rover_ws/install/rover_description/share/rover_description/package.dsv
+[4.639s] -- Installing: /home/ros/urc_rover_ws/install/rover_description/share/ament_index/resource_index/packages/rover_description
+[4.641s] -- Installing: /home/ros/urc_rover_ws/install/rover_description/share/rover_description/cmake/rover_descriptionConfig.cmake
+[4.643s] -- Installing: /home/ros/urc_rover_ws/install/rover_description/share/rover_description/cmake/rover_descriptionConfig-version.cmake
+[4.645s] -- Installing: /home/ros/urc_rover_ws/install/rover_description/share/rover_description/package.xml
+[4.656s] Invoked command in '/home/ros/urc_rover_ws/build/rover_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ros/urc_rover_ws/build/rover_description

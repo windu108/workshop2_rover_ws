@@ -1,0 +1,6 @@
+Invoking command in '/home/ros/urc_rover_ws/build/rover_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ros/urc_rover_ws/src/rover_description -DCMAKE_INSTALL_PREFIX=/home/ros/urc_rover_ws/install/rover_description
+Invoked command in '/home/ros/urc_rover_ws/build/rover_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ros/urc_rover_ws/src/rover_description -DCMAKE_INSTALL_PREFIX=/home/ros/urc_rover_ws/install/rover_description
+Invoking command in '/home/ros/urc_rover_ws/build/rover_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ros/urc_rover_ws/build/rover_description -- -j8 -l8
+Invoked command in '/home/ros/urc_rover_ws/build/rover_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ros/urc_rover_ws/build/rover_description -- -j8 -l8
+Invoking command in '/home/ros/urc_rover_ws/build/rover_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ros/urc_rover_ws/build/rover_description
+Invoked command in '/home/ros/urc_rover_ws/build/rover_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ros/urc_rover_ws/build/rover_description

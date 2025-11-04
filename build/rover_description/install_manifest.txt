@@ -1,0 +1,15 @@
+/home/ros/urc_rover_ws/install/rover_description/share/ament_index/resource_index/package_run_dependencies/rover_description
+/home/ros/urc_rover_ws/install/rover_description/share/ament_index/resource_index/parent_prefix_path/rover_description
+/home/ros/urc_rover_ws/install/rover_description/share/rover_description/environment/ament_prefix_path.sh
+/home/ros/urc_rover_ws/install/rover_description/share/rover_description/environment/ament_prefix_path.dsv
+/home/ros/urc_rover_ws/install/rover_description/share/rover_description/environment/path.sh
+/home/ros/urc_rover_ws/install/rover_description/share/rover_description/environment/path.dsv
+/home/ros/urc_rover_ws/install/rover_description/share/rover_description/local_setup.bash
+/home/ros/urc_rover_ws/install/rover_description/share/rover_description/local_setup.sh
+/home/ros/urc_rover_ws/install/rover_description/share/rover_description/local_setup.zsh
+/home/ros/urc_rover_ws/install/rover_description/share/rover_description/local_setup.dsv
+/home/ros/urc_rover_ws/install/rover_description/share/rover_description/package.dsv
+/home/ros/urc_rover_ws/install/rover_description/share/ament_index/resource_index/packages/rover_description
+/home/ros/urc_rover_ws/install/rover_description/share/rover_description/cmake/rover_descriptionConfig.cmake
+/home/ros/urc_rover_ws/install/rover_description/share/rover_description/cmake/rover_descriptionConfig-version.cmake
+/home/ros/urc_rover_ws/install/rover_description/share/rover_description/package.xml

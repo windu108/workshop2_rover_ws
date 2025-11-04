@@ -1,0 +1,216 @@
+<?xml version="1.0"?>
+<robot name="box_6w">
+
+  <!-- ===== Base (a rectangular box) ===== -->
+  <link name="base_link">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <!-- size: length x width x height -->
+        <box size="1.0 0.6 0.2"/>
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0.4 0.8 1.0"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="1.0 0.6 0.2"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="12.0"/>
+      <!-- rough inertia of a box: Ixx/Iyy/Izz approximations -->
+      <inertia ixx="0.25" ixy="0.0" ixz="0.0" iyy="0.35" iyz="0.0" izz="0.45"/>
+    </inertial>
+  </link>
+
+  <!-- ===== Wheel template (we'll create 6 wheel links) =====
+       Cylinder geometry: radius = wheel radius, length = wheel width.
+       Cylinder axis is along the link's local Z axis, and joints below
+       will rotate around Z (axis="0 0 1").
+  -->
+
+  <!-- Front left wheel -->
+  <link name="wheel_front_left">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.08" length="0.05"/>
+      </geometry>
+      <material name="black">
+        <color rgba="0.05 0.05 0.05 1.0"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.08" length="0.05"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0.6"/>
+      <inertia ixx="0.0006" ixy="0.0" ixz="0.0" iyy="0.0009" iyz="0.0" izz="0.0009"/>
+    </inertial>
+  </link>
+
+  <!-- Middle left wheel -->
+  <link name="wheel_middle_left">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.08" length="0.05"/>
+      </geometry>
+      <material name="black"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.08" length="0.05"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0.6"/>
+      <inertia ixx="0.0006" ixy="0.0" ixz="0.0" iyy="0.0009" iyz="0.0" izz="0.0009"/>
+    </inertial>
+  </link>
+
+  <!-- Rear left wheel -->
+  <link name="wheel_rear_left">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.08" length="0.05"/>
+      </geometry>
+      <material name="black"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.08" length="0.05"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0.6"/>
+      <inertia ixx="0.0006" ixy="0.0" ixz="0.0" iyy="0.0009" iyz="0.0" izz="0.0009"/>
+    </inertial>
+  </link>
+
+  <!-- Mirror the three wheels on the right -->
+  <link name="wheel_front_right">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.08" length="0.05"/>
+      </geometry>
+      <material name="black"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.08" length="0.05"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0.6"/>
+      <inertia ixx="0.0006" ixy="0.0" ixz="0.0" iyy="0.0009" iyz="0.0" izz="0.0009"/>
+    </inertial>
+  </link>
+
+  <link name="wheel_middle_right">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.08" length="0.05"/>
+      </geometry>
+      <material name="black"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.08" length="0.05"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0.6"/>
+      <inertia ixx="0.0006" ixy="0.0" ixz="0.0" iyy="0.0009" iyz="0.0" izz="0.0009"/>
+    </inertial>
+  </link>
+
+  <link name="wheel_rear_right">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.08" length="0.05"/>
+      </geometry>
+      <material name="black"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.08" length="0.05"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0.6"/>
+      <inertia ixx="0.0006" ixy="0.0" ixz="0.0" iyy="0.0009" iyz="0.0" izz="0.0009"/>
+    </inertial>
+  </link>
+
+  <!-- ===== Joints: attach each wheel to the base =====
+       Positions chosen so base center is at origin:
+       base size: 1.0 x 0.6 x 0.2 (x,y,z)
+       wheel offsets (x,y,z):
+         front:  +0.35, middle: 0.0, rear: -0.35 (x)
+         left:  y= +0.35   right: y= -0.35 (y)
+         wheel center z = -0.18 (below base bottom)
+  -->
+
+  <!-- LEFT SIDE -->
+  <joint name="joint_wheel_front_left" type="continuous">
+    <parent link="base_link"/>
+    <child link="wheel_front_left"/>
+    <origin xyz="0.35 0.28 -0.18" rpy="0 0 0"/>
+    <!-- wheel rotates about its cylinder axis: Z -->
+    <axis xyz="0 0 1"/>
+  </joint>
+
+  <joint name="joint_wheel_middle_left" type="continuous">
+    <parent link="base_link"/>
+    <child link="wheel_middle_left"/>
+    <origin xyz="0.0 0.28 -0.18" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+  </joint>
+
+  <joint name="joint_wheel_rear_left" type="continuous">
+    <parent link="base_link"/>
+    <child link="wheel_rear_left"/>
+    <origin xyz="-0.35 0.28 -0.18" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+  </joint>
+
+  <!-- RIGHT SIDE -->
+  <joint name="joint_wheel_front_right" type="continuous">
+    <parent link="base_link"/>
+    <child link="wheel_front_right"/>
+    <!-- note negative y for right side -->
+    <origin xyz="0.35 -0.28 -0.18" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+  </joint>
+
+  <joint name="joint_wheel_middle_right" type="continuous">
+    <parent link="base_link"/>
+    <child link="wheel_middle_right"/>
+    <origin xyz="0.0 -0.28 -0.18" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+  </joint>
+
+  <joint name="joint_wheel_rear_right" type="continuous">
+    <parent link="base_link"/>
+    <child link="wheel_rear_right"/>
+    <origin xyz="-0.35 -0.28 -0.18" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+  </joint>
+
+</robot>
